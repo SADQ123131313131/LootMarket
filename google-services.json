@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84661351754",
+    "project_id": "sadiqai-editor",
+    "storage_bucket": "sadiqai-editor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84661351754:android:9b8eea984033222e28bdb3",
+        "android_client_info": {
+          "package_name": "com.yourname.lootmarket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6dzRef336vYojEQju_ANj1CMfkpsLGFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
